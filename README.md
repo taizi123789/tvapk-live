@@ -8,5 +8,10 @@
 | --- | --- | --- | --- |
 | 爱看TV 极简版 | 1.0 | 电视频道直播 | [下载 APK](./%E7%88%B1%E7%9C%8BTV%E6%9E%81%E7%AE%80%E7%89%88.apk?raw=true) |
 | 畅享TV | 1.1.7 | 电视频道直播，支持部分频道回看 | [下载 APK](./%E7%95%85%E4%BA%ABTV_1.1.7%E5%85%8Dv1p%E7%BA%AF%E5%87%80%E7%89%88.apk?raw=true) |
-| 纯粹直播 | 1.9.9 | 网络平台直播聚合 | [下载 APK](https://github.com/taizi123789/tvapk-live/releases/download/batch-01/pure-live-1.9.9.apk) |
 | 柠檬TV | 5.9.12.141 | 电视频道直播 | [下载 APK](./%E6%9F%A0%E6%AA%ACTV%EF%BC%88%E7%9B%B4%E6%92%AD%EF%BC%89.apk?raw=true) |
+
+## 收录规则
+
+- APK 按主要功能归入直播或点播仓库，内容相同的文件只收录一份。
+- 单个 APK 上限为 40 MiB（41,943,040 字节），超出上限的安装包跳过。
+- 收录的 APK 直接放在对应仓库的主分支，README 提供文件下载入口。
