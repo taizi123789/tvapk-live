@@ -40,7 +40,6 @@
 | 翡翠TV | 1.0.3 | 电视频道直播 | [下载 APK](./%E7%BF%A1%E7%BF%A0TV1.0.3%EF%BC%88%E7%9B%B4%E6%92%AD%EF%BC%89.apk?raw=true) |
 | 芸影直播 | 1.0.1 | 电视频道直播 | [下载 APK](./%E8%8A%B8%E5%BD%B1%E7%9B%B4%E6%92%AD-YJ.apk?raw=true) |
 | 蓝光直播 | 5.2.0 | 电视频道直播 | [下载 APK](./%E8%93%9D%E5%85%89%E7%9B%B4%E6%92%AD%205.2.0%20.apk?raw=true) |
-| 融合终端 | V1.27.9_rel_2505261558 | IPTV 频道与节目单 | [下载 APK](./%E8%9E%8D%E5%90%88%E7%BB%88%E7%AB%AF.apk?raw=true) |
 | 钻石TV | 1.0.3 | 电视频道直播 | [下载 APK](./%E9%92%BB%E7%9F%B3%E7%9B%B4%E6%92%ADTV-1.0.3.apk?raw=true) |
 | 飞鸟TV | 1.3.2beta.20240922_2135 | 电视频道直播 | [下载 APK](./%E9%A3%9E%E9%B8%9FTV%EF%BC%88%E7%9B%B4%E6%B3%A2%EF%BC%89.apk?raw=true) |
 | 龍鳳TV | 9999 | 电视频道直播 | [下载 APK](./%E9%BE%8D%E9%B3%B3TV.apk?raw=true) |
